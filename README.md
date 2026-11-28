@@ -116,3 +116,12 @@ Two-week sprints. Each task is an issue on the board; work happens on a branch (
 | Nov 20 (Wk 13) | Intermediate checkup: clustering and frequent routes on the full data, first model |
 | Dec 1 (Wk 15) | Final presentation (12:00 PM): transit-gap scores, demand model, dashboard |
 | Week 15 | Final report |
+
+
+
+
+## Clarification Regarding GitHub Contributors
+
+On October 23, 2026, We were experiencing an issue with my terminal where my Git commit was not working. We consulted Claude to understand and troubleshoot the issue. During this process, Claude unexpectedly created a commit under its own author name and added all our templates, which is why it appears in the repository's contributors list.
+
+After reviewing the commit history, We confirmed that the commit (1d57080) only contained Scrum documentation, sprint log templates, and the Scrum Master rotation schedule which were all empty. It did not contain any application source code, data processing, or machine learning implementation. Team members ran every job on our own data and cloud project and reviewed everything we merged. So just wanted to be clear about it. 
