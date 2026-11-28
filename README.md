@@ -23,7 +23,7 @@ We use every rideshare trip the City of Chicago has published (Transportation Ne
 | --- | --- | --- | --- |
 | Harsh Shah | hshah82 | harshsha0703, hshah82 | Data ingestion and cloud pipeline, trip-data EDA, FP-Growth and its validation, transit-gap score, dashboard, Scrum Master |
 | Dharmik Patel | dpate497 | dpatel246 | Area × hour feature table, demand model (GBT) and its evaluation |
-| Yousuf Hussain | shuss26 | yousufhussain05 | Supporting datasets and their Spark EDA, population and income per area, K-means validation, BigQuery catalog, docs |
+| Yousuf Hussain | shuss26 | yousufhussain05 | Supporting datasets and their Spark EDA, CTA 'L' access per area, population and income per area, K-means validation, BigQuery catalog, docs |
 
 Project board: https://github.com/users/harshsha0703/projects/3
 Sprint logs (kickoffs, stand-ups, retros): `docs/sprint-logs/`
